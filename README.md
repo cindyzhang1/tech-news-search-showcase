@@ -44,4 +44,4 @@ The application loads articles from CSV or JSON files and builds in-memory index
 
 ## Source Code
 
-Source code remains private in accordance with university policy.
+Remains private in accordance with university policy.
